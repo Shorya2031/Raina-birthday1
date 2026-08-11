@@ -1,0 +1,2324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Raina ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#fff7fb;
+    color:#402532;
+    overflow-x:hidden;
+}
+
+button,input{
+    font:inherit;
+}
+
+button{
+    cursor:pointer;
+}
+
+.hidden{
+    display:none!important;
+}
+
+.screen{
+    min-height:100vh;
+    width:100%;
+}
+
+.btn{
+    border:0;
+    padding:15px 28px;
+    border-radius:50px;
+    color:white;
+    font-weight:bold;
+    background:linear-gradient(135deg,#ff5c91,#a56cff);
+    box-shadow:0 12px 35px rgba(220,80,130,.25);
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px) scale(1.03);
+}
+
+.btn:active{
+    transform:scale(.96);
+}
+
+/* BACKGROUND */
+
+.bg{
+    position:fixed;
+    inset:0;
+    z-index:-10;
+    background:
+    radial-gradient(circle at 50% 15%,#fff 0%,#ffe9f2 45%,#f1e9ff 100%);
+}
+
+.spark{
+    position:fixed;
+    width:5px;
+    height:5px;
+    background:#ff79a7;
+    border-radius:50%;
+    opacity:.35;
+    animation:spark 3s infinite;
+}
+
+@keyframes spark{
+    0%,100%{
+        transform:scale(.4);
+        opacity:.15;
+    }
+    50%{
+        transform:scale(1.5);
+        opacity:.8;
+    }
+}
+
+/* INTRO */
+
+#intro{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:25px;
+}
+
+.intro-content{
+    width:min(92%,700px);
+    animation:up 1s ease;
+}
+
+@keyframes up{
+    from{
+        opacity:0;
+        transform:translateY(35px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.label{
+    color:#b75576;
+    font-size:12px;
+    letter-spacing:4px;
+    text-transform:uppercase;
+}
+
+.intro-content h1{
+    font-family:Georgia,serif;
+    font-size:clamp(55px,14vw,110px);
+    color:#54283d;
+    margin:25px 0;
+    line-height:.9;
+}
+
+.typing{
+    min-height:80px;
+    font-size:18px;
+    color:#765663;
+    line-height:1.8;
+}
+
+.intro-content .btn{
+    margin-top:30px;
+}
+
+/* CARDS */
+
+.card{
+    width:min(92%,500px);
+    padding:40px 25px;
+    border-radius:32px;
+    background:rgba(255,255,255,.9);
+    box-shadow:0 25px 90px rgba(80,40,60,.14);
+    text-align:center;
+}
+
+.card .emoji{
+    font-size:65px;
+}
+
+.card h2{
+    font-family:Georgia,serif;
+    font-size:38px;
+    color:#552b40;
+    margin:15px 0;
+}
+
+.card p{
+    color:#765866;
+    line-height:1.7;
+    margin-bottom:22px;
+}
+
+.card input{
+    width:100%;
+    padding:15px 20px;
+    border-radius:50px;
+    border:2px solid #efd4df;
+    outline:none;
+    text-align:center;
+    color:#542b40;
+    margin-bottom:12px;
+}
+
+.error{
+    display:none;
+    color:#e45179;
+    font-size:13px;
+    margin-top:12px;
+}
+
+/* PASSWORD */
+
+#password{
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:25px;
+}
+
+/* MESSAGE */
+
+#message{
+    display:none;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:25px;
+}
+
+.message-card{
+    width:min(92%,700px);
+}
+
+.message-card h2{
+    font-family:Georgia,serif;
+    font-size:clamp(42px,10vw,75px);
+    color:#54283d;
+    margin-bottom:25px;
+}
+
+.message-text{
+    min-height:100px;
+    font-size:18px;
+    color:#765866;
+    line-height:1.9;
+}
+
+.dots{
+    margin:25px;
+    color:#dd6387;
+    letter-spacing:8px;
+}
+
+/* ENTRY */
+
+#entry{
+    display:none;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:25px;
+}
+
+.entry-icon{
+    font-size:85px;
+    animation:float 2s infinite;
+}
+
+@keyframes float{
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+.entry-card h2{
+    font-family:Georgia,serif;
+    font-size:40px;
+    margin:15px 0;
+    color:#54283d;
+}
+
+/* BALLOONS */
+
+#balloons{
+    display:none;
+    min-height:100vh;
+    position:relative;
+    overflow:hidden;
+    background:
+    linear-gradient(180deg,#fff2f7,#f4edff);
+    text-align:center;
+}
+
+.balloon-title{
+    position:absolute;
+    top:7%;
+    width:100%;
+    z-index:5;
+    padding:0 20px;
+}
+
+.balloon-title h2{
+    font-family:Georgia,serif;
+    color:#54283d;
+    font-size:clamp(38px,9vw,65px);
+    margin-bottom:15px;
+}
+
+.balloon-title p{
+    color:#806270;
+    line-height:1.6;
+}
+
+.balloon{
+    position:absolute;
+    width:92px;
+    height:115px;
+    border-radius:50% 50% 48% 48%;
+    cursor:pointer;
+    box-shadow:
+    inset -15px -20px 25px rgba(0,0,0,.13),
+    0 20px 40px rgba(60,30,50,.15);
+    animation:balloon 4s ease-in-out infinite;
+    transition:.25s;
+}
+
+.balloon:hover{
+    transform:scale(1.08);
+}
+
+.balloon:before{
+    content:"";
+    position:absolute;
+    top:16px;
+    left:20px;
+    width:18px;
+    height:40px;
+    border-radius:50%;
+    background:rgba(255,255,255,.55);
+    transform:rotate(25deg);
+}
+
+.balloon:after{
+    content:"";
+    position:absolute;
+    bottom:-9px;
+    left:38px;
+    width:17px;
+    height:17px;
+    background:inherit;
+    transform:rotate(45deg);
+}
+
+.string{
+    position:absolute;
+    top:112px;
+    left:46px;
+    width:1px;
+    height:190px;
+    background:#88747e;
+}
+
+@keyframes balloon{
+    0%,100%{
+        margin-top:0;
+        transform:rotate(-3deg);
+    }
+    50%{
+        margin-top:-25px;
+        transform:rotate(3deg);
+    }
+}
+
+.b1{
+    left:7%;
+    top:35%;
+    background:#ff6490;
+}
+
+.b2{
+    left:27%;
+    top:58%;
+    background:#9274ff;
+    animation-delay:1s;
+}
+
+.b3{
+    left:47%;
+    top:35%;
+    background:#ffad55;
+    animation-delay:1.7s;
+}
+
+.b4{
+    right:27%;
+    top:58%;
+    background:#58c7be;
+    animation-delay:.5s;
+}
+
+.b5{
+    right:7%;
+    top:35%;
+    background:#e967c0;
+    animation-delay:2s;
+}
+
+.pop{
+    animation:popBalloon .35s forwards!important;
+}
+
+@keyframes popBalloon{
+    to{
+        transform:scale(1.5);
+        opacity:0;
+    }
+}
+
+.balloon-msg{
+    position:fixed;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%) scale(.6);
+    opacity:0;
+    pointer-events:none;
+    z-index:100;
+    width:min(90%,450px);
+    padding:32px;
+    border-radius:30px;
+    background:white;
+    box-shadow:0 30px 100px rgba(50,20,40,.3);
+    transition:.4s;
+}
+
+.balloon-msg.show{
+    opacity:1;
+    transform:translate(-50%,-50%) scale(1);
+}
+
+.balloon-msg h3{
+    font-family:Georgia,serif;
+    color:#d2547c;
+    font-size:30px;
+    margin-bottom:12px;
+}
+
+.balloon-msg p{
+    color:#765765;
+    line-height:1.8;
+}
+
+.balloon-count{
+    position:absolute;
+    bottom:6%;
+    width:100%;
+    color:#a25973;
+    font-weight:bold;
+}
+
+#continueBalloon{
+    display:none;
+    position:absolute;
+    bottom:12%;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:10;
+}
+
+/* MAIN */
+
+#main{
+    display:none;
+}
+
+nav{
+    position:fixed;
+    z-index:200;
+    top:15px;
+    left:50%;
+    transform:translateX(-50%);
+    width:min(92%,650px);
+    padding:13px 20px;
+    border-radius:50px;
+    background:rgba(255,255,255,.8);
+    backdrop-filter:blur(15px);
+    box-shadow:0 10px 40px rgba(80,40,60,.12);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav strong{
+    color:#713b52;
+}
+
+.hero{
+    min-height:100vh;
+    padding:100px 20px 50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:
+    radial-gradient(circle at 50% 25%,#fff,#ffe8f0 60%,#f4eaff);
+}
+
+.hero h1{
+    font-family:Georgia,serif;
+    font-size:clamp(55px,14vw,125px);
+    color:#54283d;
+    line-height:.9;
+    margin:25px 0;
+}
+
+.hero h1 span{
+    color:#e7678e;
+}
+
+.hero p{
+    max-width:680px;
+    color:#765765;
+    font-size:18px;
+    line-height:1.9;
+}
+
+.scroll{
+    margin-top:45px;
+    letter-spacing:4px;
+    color:#b05d76;
+    font-size:12px;
+}
+
+/* SECTIONS */
+
+.section{
+    max-width:950px;
+    margin:auto;
+    padding:90px 20px;
+}
+
+.title{
+    text-align:center;
+    font-family:Georgia,serif;
+    color:#54283d;
+    font-size:clamp(38px,8vw,60px);
+    margin-bottom:45px;
+}
+
+.title span{
+    color:#e7668e;
+}
+
+/* BOXES */
+
+.box-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.box{
+    background:white;
+    padding:30px 20px;
+    border-radius:28px;
+    text-align:center;
+    box-shadow:0 20px 60px rgba(80,40,60,.1);
+    transition:.3s;
+    cursor:pointer;
+}
+
+.box:hover{
+    transform:translateY(-8px) rotate(1deg);
+}
+
+.box-icon{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.box h3{
+    color:#62364a;
+    margin-bottom:10px;
+}
+
+.box p{
+    color:#856875;
+    font-size:14px;
+    line-height:1.6;
+}
+
+/* LETTER */
+
+.letter{
+    background:white;
+    padding:45px 30px;
+    border-radius:32px;
+    text-align:center;
+    box-shadow:0 20px 60px rgba(80,40,60,.1);
+}
+
+.letter p{
+    max-width:700px;
+    margin:auto;
+    color:#765765;
+    line-height:2;
+}
+
+/* GAME */
+
+.game{
+    background:white;
+    padding:40px 25px;
+    border-radius:32px;
+    text-align:center;
+    box-shadow:0 20px 60px rgba(80,40,60,.1);
+}
+
+.score{
+    color:#df6087;
+    font-size:22px;
+    font-weight:bold;
+    margin:20px;
+}
+
+.game-heart{
+    display:inline-block;
+    font-size:85px;
+    cursor:pointer;
+    animation:heartbeat 1s infinite;
+    user-select:none;
+}
+
+@keyframes heartbeat{
+    50%{
+        transform:scale(1.15);
+    }
+}
+
+.game-text{
+    color:#806270;
+}
+
+/* CAKE */
+
+.cake-section{
+    text-align:center;
+}
+
+.cake{
+    position:relative;
+    width:220px;
+    height:120px;
+    margin:90px auto 35px;
+    border-radius:20px 20px 15px 15px;
+    background:linear-gradient(#ffb4c9,#eb7398);
+    box-shadow:0 25px 60px rgba(180,70,100,.2);
+}
+
+.cake:before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:45px;
+    top:-30px;
+    border-radius:50%;
+    background:#fff0f5;
+}
+
+.candle{
+    position:absolute;
+    width:15px;
+    height:50px;
+    top:-80px;
+    left:50%;
+    transform:translateX(-50%);
+    background:#ffd36a;
+    border-radius:5px;
+}
+
+.flame{
+    position:absolute;
+    width:20px;
+    height:28px;
+    top:-27px;
+    left:-2px;
+    border-radius:50%;
+    background:#ff9b32;
+    animation:flame .7s infinite;
+}
+
+@keyframes flame{
+    50%{
+        transform:scale(1.2) rotate(5deg);
+    }
+}
+
+/* FINAL */
+
+.final{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px 20px;
+    background:linear-gradient(135deg,#fff0f5,#f1ebff);
+}
+
+.final-heart{
+    font-size:100px;
+    animation:heartbeat 1s infinite;
+}
+
+.final h2{
+    font-family:Georgia,serif;
+    font-size:clamp(45px,11vw,100px);
+    color:#54283d;
+    margin:20px 0;
+}
+
+.final p{
+    max-width:650px;
+    color:#765765;
+    line-height:1.9;
+}
+
+/* MODAL */
+
+.modal{
+    position:fixed;
+    inset:0;
+    z-index:400;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    background:rgba(40,20,30,.72);
+    backdrop-filter:blur(8px);
+}
+
+.modal-card{
+    width:min(92%,520px);
+    padding:35px;
+    border-radius:30px;
+    background:white;
+    text-align:center;
+    animation:modalPop .35s ease;
+}
+
+@keyframes modalPop{
+    from{
+        transform:scale(.7);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+.modal-card h2{
+    font-family:Georgia,serif;
+    color:#d35c82;
+    margin-bottom:20px;
+}
+
+.modal-card p{
+    color:#765765;
+    line-height:1.9;
+}
+
+.close{
+    float:right;
+    border:0;
+    background:none;
+    font-size:26px;
+    color:#684353;
+}
+
+/* FIREWORKS */
+
+#fireworks{
+    position:fixed;
+    inset:0;
+    z-index:1000;
+    display:none;
+    pointer-events:none;
+    background:rgba(5,0,15,.45);
+    overflow:hidden;
+}
+
+.firework{
+    position:absolute;
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:white;
+    box-shadow:
+    0 0 12px white,
+    0 0 25px #ff6ba9;
+}
+
+.firework-particle{
+    position:absolute;
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:white;
+    box-shadow:0 0 15px white;
+    animation:explode 1.7s ease-out forwards;
+}
+
+@keyframes explode{
+    from{
+        transform:translate(0,0) scale(1);
+        opacity:1;
+    }
+    to{
+        transform:
+        translate(var(--x),var(--y))
+        scale(.2);
+        opacity:0;
+    }
+}
+
+.final-surprise{
+    position:fixed;
+    inset:0;
+    z-index:1100;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    pointer-events:none;
+}
+
+.final-surprise h1{
+    font-family:Georgia,serif;
+    font-size:clamp(45px,12vw,110px);
+    color:white;
+    text-shadow:
+    0 0 20px #ff6b9d,
+    0 0 50px #ff6b9d,
+    0 0 100px #9b68ff;
+    animation:finalIn 1s ease;
+}
+
+.final-surprise p{
+    color:white;
+    font-size:20px;
+    margin-top:15px;
+}
+
+@keyframes finalIn{
+    from{
+        opacity:0;
+        transform:scale(.5);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+/* CONFETTI */
+
+.confetti{
+    position:fixed;
+    top:-20px;
+    width:10px;
+    height:10px;
+    z-index:1050;
+    animation:fall 4s linear forwards;
+}
+
+@keyframes fall{
+    to{
+        transform:
+        translateY(110vh)
+        rotate(720deg);
+        opacity:0;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+    .box-grid{
+        grid-template-columns:1fr;
+    }
+
+    .balloon{
+        width:65px;
+        height:85px;
+    }
+
+    .string{
+        top:82px;
+        left:32px;
+    }
+
+    .b1{
+        left:3%;
+    }
+
+    .b2{
+        left:12%;
+    }
+
+    .b3{
+        left:43%;
+    }
+
+    .b4{
+        right:12%;
+    }
+
+    .b5{
+        right:3%;
+    }
+
+    nav{
+        font-size:13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg" id="bg"></div>
+
+<!-- INTRO -->
+
+<section id="intro" class="screen">
+
+<div class="intro-content">
+
+<div class="label">
+A little secret for someone special
+</div>
+
+<h1>Hey Raina...</h1>
+
+<div class="typing" id="introText"></div>
+
+<button class="btn" onclick="showPassword()">
+Continue 👀
+</button>
+
+</div>
+
+</section>
+
+
+<!-- PASSWORD -->
+
+<section id="password" class="screen">
+
+<div class="card">
+
+<div class="emoji">🔐</div>
+
+<h2>One Little Secret</h2>
+
+<p>
+Okayyy... before you enter,
+there's one password you need to know. 👀
+</p>
+
+<input
+id="passwordInput"
+type="password"
+placeholder="Enter birthday pass"
+autocomplete="off"
+>
+
+<button class="btn" onclick="checkPassword()">
+Unlock ✨
+</button>
+
+<div class="error" id="passwordError">
+Nope 😭 Try again!
+</div>
+
+</div>
+
+</section>
+
+
+<!-- MESSAGE -->
+
+<section id="message" class="screen">
+
+<div class="message-card">
+
+<div class="label">
+Password accepted ✓
+</div>
+
+<h2>Well well well... 👀</h2>
+
+<div class="message-text" id="messageText"></div>
+
+<div class="dots">• • •</div>
+
+<button class="btn" onclick="goEntry()">
+For a Surprise... Click Here 🎁
+</button>
+
+</div>
+
+</section>
+
+
+<!-- ENTRY -->
+
+<section id="entry" class="screen">
+
+<div class="card">
+
+<div class="entry-icon">🚪</div>
+
+<h2>Secret Entry</h2>
+
+<p>
+You made it this far... 😭❤️
+But there's one more tiny gate.
+</p>
+
+<input
+id="entryInput"
+type="password"
+placeholder="Entry pass"
+autocomplete="off"
+>
+
+<button class="btn" onclick="checkEntry()">
+Enter ✨
+</button>
+
+<div class="error" id="entryError">
+Hmm... wrong entry pass 👀
+</div>
+
+</div>
+
+</section>
+
+
+<!-- BALLOONS -->
+
+<section id="balloons">
+
+<div class="balloon-title">
+
+<div class="label">
+Level 1
+</div>
+
+<h2>Pop The Balloons 🎈</h2>
+
+<p>
+Tap every balloon...<br>
+Each one is hiding a little message for you. ❤️
+</p>
+
+</div>
+
+<div class="balloon b1" onclick="popBalloon(this,0)">
+<div class="string"></div>
+</div>
+
+<div class="balloon b2" onclick="popBalloon(this,1)">
+<div class="string"></div>
+</div>
+
+<div class="balloon b3" onclick="popBalloon(this,2)">
+<div class="string"></div>
+</div>
+
+<div class="balloon b4" onclick="popBalloon(this,3)">
+<div class="string"></div>
+</div>
+
+<div class="balloon b5" onclick="popBalloon(this,4)">
+<div class="string"></div>
+</div>
+
+<div class="balloon-msg" id="balloonMsg">
+
+<h3 id="balloonMsgTitle">
+💥 Pop!
+</h3>
+
+<p id="balloonMsgText"></p>
+
+</div>
+
+<div class="balloon-count">
+Balloons popped:
+<span id="balloonCount">0</span>/5
+</div>
+
+<button
+class="btn"
+id="continueBalloon"
+onclick="openMain()">
+Continue to your surprise ❤️
+</button>
+
+</section>
+
+
+<!-- MAIN -->
+
+<main id="main">
+
+<nav>
+<strong>For Raina ❤️</strong>
+<span>Birthday Edition ✨</span>
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+
+<div class="label">
+The actual surprise
+</div>
+
+<h1>
+Happy Birthday,<br>
+<span>Raina ❤️</span>
+</h1>
+
+<p>
+I could have just said "Happy Birthday"...
+but where's the fun in that? 😂
+So I made you a whole little universe instead.
+</p>
+
+<div class="scroll">
+↓ KEEP SCROLLING ↓
+</div>
+
+</div>
+
+</section>
+
+
+<!-- MYSTERY BOXES -->
+
+<section class="section">
+
+<h2 class="title">
+Mystery <span>Boxes</span> 🎁
+</h2>
+
+<div class="box-grid">
+
+<div class="box" onclick="openModal('letterModal')">
+<div class="box-icon">💌</div>
+<h3>A Little Letter</h3>
+<p>
+Something I actually wanted to say.
+</p>
+</div>
+
+<div class="box" onclick="openModal('secretModal')">
+<div class="box-icon">🤫</div>
+<h3>Secret Message</h3>
+<p>
+Okay... this one is slightly embarrassing.
+</p>
+</div>
+
+<div class="box" onclick="openModal('memoryModal')">
+<div class="box-icon">✨</div>
+<h3>Memory Box</h3>
+<p>
+No photos. Just moments.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- LETTER -->
+
+<section class="section">
+
+<div class="letter">
+
+<h2 class="title">
+A Little <span>Letter</span> 💌
+</h2>
+
+<p>
+Hey Raina,<br><br>
+
+I know this is probably way more dramatic
+than a normal birthday wish 😂,
+but honestly that's exactly why I made it.
+
+I just wanted to create something
+that could make you smile for a few minutes.
+
+Keep smiling.
+Keep being your crazy self.
+Keep annoying everyone around you. 😭😂
+
+And most importantly,
+never forget that you deserve
+all the happiness in the world.
+
+Happy Birthday, Raina. ❤️
+</p>
+
+</div>
+
+</section>
+
+
+<!-- GAME -->
+
+<section class="section">
+
+<h2 class="title">
+Mini <span>Game</span> 🎮
+</h2>
+
+<div class="game">
+
+<p class="game-text">
+Tap the heart as many times as possible!
+</p>
+
+<div class="score">
+Score: <span id="score">0</span>
+</div>
+
+<div
+class="game-heart"
+onclick="hitHeart()">
+❤️
+</div>
+
+<p class="game-text" id="gameText">
+Come on birthday girl 😭😂
+</p>
+
+</div>
+
+</section>
+
+
+<!-- CAKE -->
+
+<section class="section cake-section">
+
+<h2 class="title">
+Make A <span>Wish</span> 🎂
+</h2>
+
+<div class="cake">
+
+<div class="candle">
+<div class="flame"></div>
+</div>
+
+</div>
+
+<p class="cake-note">
+Close your eyes...<br>
+make one wish... ✨
+</p>
+
+<button class="btn" onclick="blowCandle()">
+Blow The Candle 🕯️
+</button>
+
+</section>
+
+
+<!-- FINAL -->
+
+<section class="final">
+
+<div class="final-heart">
+❤️
+</div>
+
+<h2>
+Stay Happy,<br>
+Birthday Girl.
+</h2>
+
+<p>
+May this year give you countless reasons
+to smile, beautiful memories,
+unexpected happiness and everything
+your heart secretly wishes for.
+</p>
+
+<br>
+
+<button class="btn" onclick="bigFinalSurprise()">
+One Last Surprise 🎆
+</button>
+
+</section>
+
+</main>
+
+
+<!-- LETTER MODAL -->
+
+<div class="modal" id="letterModal">
+
+<div class="modal-card">
+
+<button class="close" onclick="closeModal('letterModal')">
+×
+</button>
+
+<h2>💌 A Little Letter</h2>
+
+<p>
+Hey Raina ❤️<br><br>
+
+If you're reading this,
+then congratulations...
+you survived the whole website. 😂
+
+I genuinely hope this little surprise
+made you smile.
+
+Sometimes we don't need a huge reason
+to make someone feel special.
+
+Sometimes a small message,
+a stupid joke,
+or a tiny surprise is enough.
+
+So here's yours.
+
+Happy Birthday. ❤️
+</p>
+
+</div>
+
+</div>
+
+
+<!-- SECRET MODAL -->
+
+<div class="modal" id="secretModal">
+
+<div class="modal-card">
+
+<button class="close" onclick="closeModal('secretModal')">
+×
+</button>
+
+<h2>🤫 Secret Message</h2>
+
+<p>
+Okay listen... 👀<br><br>
+
+You're officially one of those people
+who deserves a little extra happiness today.
+
+And yes...
+
+you are also officially responsible
+for me spending way too much time
+coding this. 😭😂❤️
+</p>
+
+</div>
+
+</div>
+
+
+<!--memoryModal-->
+
+<div class="modal-card">
+
+<button class="close" onclick="closeModal('memoryModal')">
+×
+</button>
+
+<h2>✨ Memory Box</h2>
+
+<p>
+No photos needed. ❤️<br><br>
+
+Some memories don't need pictures.
+They stay in your mind because
+of the people, the laughs,
+the random conversations,
+and all those little moments
+that somehow become special.
+
+So this box is just a reminder...
+
+Some moments are worth keeping forever. 🫶
+</p>
+
+</div>
+
+</div>
+
+
+<!-- FIREWORKS -->
+
+<div id="fireworks"></div>
+
+<div class="final-surprise" id="finalSurprise">
+
+<div>
+
+<h1>HAPPY BIRTHDAY<br>RAINA ❤️</h1>
+
+<p>
+You deserve all the happiness in the world. ✨
+</p>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* =====================================================
+   INTRO TYPING
+===================================================== */
+
+const introText =
+"There's something waiting for you here... " +
+"but obviously I can't make it that easy. 😂❤️";
+
+let introIndex = 0;
+
+function typeIntro(){
+
+    if(introIndex < introText.length){
+
+        document.getElementById("introText").textContent +=
+        introText.charAt(introIndex);
+
+        introIndex++;
+
+        setTimeout(typeIntro,35);
+    }
+}
+
+typeIntro();
+
+
+/* =====================================================
+   SCREEN HELPER
+===================================================== */
+
+function hideAll(){
+
+    document.getElementById("intro").style.display="none";
+    document.getElementById("password").style.display="none";
+    document.getElementById("message").style.display="none";
+    document.getElementById("entry").style.display="none";
+    document.getElementById("balloons").style.display="none";
+    document.getElementById("main").style.display="none";
+}
+
+
+/* =====================================================
+   PASSWORD
+===================================================== */
+
+function showPassword(){
+
+    hideAll();
+
+    const screen =
+    document.getElementById("password");
+
+    screen.style.display="flex";
+
+    window.scrollTo(0,0);
+
+    setTimeout(()=>{
+        document.getElementById("passwordInput").focus();
+    },300);
+}
+
+
+function checkPassword(){
+
+    const input =
+    document.getElementById("passwordInput").value.trim();
+
+    const error =
+    document.getElementById("passwordError");
+
+    /*
+       BIRTHDAY PASS
+       02/09
+    */
+
+    if(input === "02/09"){
+
+        error.style.display="none";
+
+        hideAll();
+
+        document.getElementById("message").style.display="flex";
+
+        typeMessage();
+
+        window.scrollTo(0,0);
+
+    }else{
+
+        error.style.display="block";
+
+        const box =
+        document.getElementById("passwordInput");
+
+        box.style.animation="shake .3s";
+
+        setTimeout(()=>{
+            box.style.animation="";
+        },300);
+    }
+}
+
+
+/* ENTER KEY FOR PASSWORD */
+
+document.getElementById("passwordInput")
+.addEventListener("keydown",function(e){
+
+    if(e.key==="Enter"){
+        checkPassword();
+    }
+
+});
+
+
+/* =====================================================
+   MESSAGE
+===================================================== */
+
+const messageText =
+"Okayyy... you actually got the password. 😭❤️ " +
+"But this isn't the surprise yet. " +
+"I made one more little gate for you... " +
+"because apparently I enjoy making you work for your birthday surprise. 😂";
+
+let messageIndex=0;
+
+function typeMessage(){
+
+    const element =
+    document.getElementById("messageText");
+
+    element.textContent="";
+
+    messageIndex=0;
+
+    function write(){
+
+        if(messageIndex < messageText.length){
+
+            element.textContent +=
+            messageText.charAt(messageIndex);
+
+            messageIndex++;
+
+            setTimeout(write,30);
+        }
+
+    }
+
+    write();
+}
+
+
+/* =====================================================
+   ENTRY
+===================================================== */
+
+function goEntry(){
+
+    hideAll();
+
+    document.getElementById("entry").style.display="flex";
+
+    window.scrollTo(0,0);
+
+    setTimeout(()=>{
+        document.getElementById("entryInput").focus();
+    },300);
+}
+
+
+function checkEntry(){
+
+    const input =
+    document.getElementById("entryInput").value.trim();
+
+    const error =
+    document.getElementById("entryError");
+
+    /*
+       ENTRY PASS
+
+       Change this anytime you want.
+    */
+
+    const entryPass="Raina";
+
+    if(input.toLowerCase() === entryPass.toLowerCase()){
+
+        error.style.display="none";
+
+        openBalloons();
+
+    }else{
+
+        error.style.display="block";
+
+        const box =
+        document.getElementById("entryInput");
+
+        box.style.animation="shake .3s";
+
+        setTimeout(()=>{
+            box.style.animation="";
+        },300);
+    }
+}
+
+
+/* ENTER KEY FOR ENTRY */
+
+document.getElementById("entryInput")
+.addEventListener("keydown",function(e){
+
+    if(e.key==="Enter"){
+        checkEntry();
+    }
+
+});
+
+
+/* =====================================================
+   BALLOONS
+===================================================== */
+
+const balloonMessages=[
+
+    {
+        title:"💗 First One!",
+        text:
+        "You deserve way more smiles than you probably realize."
+    },
+
+    {
+        title:"✨ Second!",
+        text:
+        "Never stop being the person who makes ordinary moments fun."
+    },
+
+    {
+        title:"😂 Third!",
+        text:
+        "Official birthday rule: today you're allowed to annoy everyone."
+    },
+
+    {
+        title:"🫶 Fourth!",
+        text:
+        "I hope this year brings you people, memories and moments worth keeping."
+    },
+
+    {
+        title:"🎂 Last One!",
+        text:
+        "And finally... Happy Birthday Raina! ❤️ Your actual surprise starts now."
+    }
+
+];
+
+let popped=0;
+
+
+function openBalloons(){
+
+    hideAll();
+
+    document.getElementById("balloons").style.display="block";
+
+    popped=0;
+
+    document.getElementById("balloonCount")
+    .textContent="0";
+
+    document.getElementById("continueBalloon")
+    .style.display="none";
+
+    window.scrollTo(0,0);
+}
+
+
+function popBalloon(balloon,index){
+
+    if(balloon.dataset.popped==="true"){
+        return;
+    }
+
+    balloon.dataset.popped="true";
+
+    balloon.classList.add("pop");
+
+    popped++;
+
+    document.getElementById("balloonCount")
+    .textContent=popped;
+
+    const data=balloonMessages[index];
+
+    document.getElementById("balloonMsgTitle")
+    .textContent=data.title;
+
+    document.getElementById("balloonMsgText")
+    .textContent=data.text;
+
+    document.getElementById("balloonMsg")
+    .classList.add("show");
+
+    createMiniPop(balloon);
+
+    setTimeout(()=>{
+
+        document.getElementById("balloonMsg")
+        .classList.remove("show");
+
+    },2200);
+
+    if(popped===5){
+
+        setTimeout(()=>{
+
+            document.getElementById("continueBalloon")
+            .style.display="block";
+
+        },1200);
+
+    }
+
+}
+
+
+/* BALLOON POP EFFECT */
+
+function createMiniPop(balloon){
+
+    const rect=balloon.getBoundingClientRect();
+
+    for(let i=0;i<15;i++){
+
+        const particle=document.createElement("div");
+
+        particle.style.position="fixed";
+        particle.style.left=
+        rect.left + rect.width/2 + "px";
+
+        particle.style.top=
+        rect.top + rect.height/2 + "px";
+
+        particle.style.width="7px";
+        particle.style.height="7px";
+
+        particle.style.borderRadius="50%";
+
+        particle.style.background=
+        ["#ff5c91","#9c7aff","#ffd166",
+         "#5ed0c4","#ef70c4"]
+        [Math.floor(Math.random()*5)];
+
+        particle.style.zIndex="150";
+
+        const angle=Math.random()*Math.PI*2;
+        const distance=40+Math.random()*80;
+
+        particle.animate([
+
+            {
+                transform:"translate(0,0)",
+                opacity:1
+            },
+
+            {
+                transform:
+                `translate(
+                    ${Math.cos(angle)*distance}px,
+                    ${Math.sin(angle)*distance}px
+                )`,
+                opacity:0
+            }
+
+        ],{
+            duration:700,
+            easing:"ease-out"
+        });
+
+        document.body.appendChild(particle);
+
+        setTimeout(()=>{
+            particle.remove();
+        },700);
+    }
+}
+
+
+/* =====================================================
+   OPEN MAIN WEBSITE
+===================================================== */
+
+function openMain(){
+
+    hideAll();
+
+    document.getElementById("main").style.display="block";
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+    createBackgroundSparks();
+
+}
+
+
+/* =====================================================
+   MYSTERY MODALS
+===================================================== */
+
+function openModal(id){
+
+    const modal=
+    document.getElementById(id);
+
+    modal.style.display="flex";
+
+    document.body.style.overflow="hidden";
+}
+
+
+function closeModal(id){
+
+    document.getElementById(id)
+    .style.display="none";
+
+    document.body.style.overflow="";
+}
+
+
+/* CLOSE MODAL BY CLICKING OUTSIDE */
+
+document.querySelectorAll(".modal")
+.forEach(modal=>{
+
+    modal.addEventListener("click",function(e){
+
+        if(e.target===modal){
+
+            modal.style.display="none";
+
+            document.body.style.overflow="";
+        }
+
+    });
+
+});
+
+
+/* =====================================================
+   MINI GAME
+===================================================== */
+
+let score=0;
+
+function hitHeart(){
+
+    score++;
+
+    document.getElementById("score")
+    .textContent=score;
+
+    const text=
+    document.getElementById("gameText");
+
+    if(score===5){
+
+        text.textContent=
+        "Okayyy you're getting serious now 😂❤️";
+
+    }
+
+    if(score===10){
+
+        text.textContent=
+        "10 already?! Birthday girl has powers 😭🔥";
+
+    }
+
+    if(score===20){
+
+        text.textContent=
+        "BROOO 20! Okay okay you win 😂🏆";
+
+    }
+
+    if(score===30){
+
+        text.textContent=
+        "30!!! Someone give her the trophy 🏆❤️";
+
+    }
+
+    createHeartParticle();
+}
+
+
+function createHeartParticle(){
+
+    const heart=document.createElement("div");
+
+    heart.textContent="❤️";
+
+    heart.style.position="fixed";
+
+    heart.style.left=
+    Math.random()*100+"vw";
+
+    heart.style.top="70%";
+
+    heart.style.fontSize=
+    (15+Math.random()*20)+"px";
+
+    heart.style.pointerEvents="none";
+
+    heart.style.zIndex="300";
+
+    heart.animate([
+
+        {
+            transform:"translateY(0) scale(.5)",
+            opacity:1
+        },
+
+        {
+            transform:
+            "translateY(-150px) scale(1.2)",
+            opacity:0
+        }
+
+    ],{
+
+        duration:1000,
+        easing:"ease-out"
+
+    });
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },1000);
+}
+
+
+/* =====================================================
+   CANDLE
+===================================================== */
+
+function blowCandle(){
+
+    const flame=
+    document.querySelector(".flame");
+
+    if(!flame) return;
+
+    flame.style.transition=".5s";
+
+    flame.style.transform=
+    "scale(0) translateY(-20px)";
+
+    flame.style.opacity="0";
+
+    setTimeout(()=>{
+
+        createConfetti(50);
+
+        alert(
+        "Wish made? ✨\n\n" +
+        "I hope it comes true. ❤️"
+        );
+
+    },600);
+
+}
+
+
+/* =====================================================
+   BIG FIREWORKS
+===================================================== */
+
+function bigFinalSurprise(){
+
+    const fireworks=
+    document.getElementById("fireworks");
+
+    const final=
+    document.getElementById("finalSurprise");
+
+    fireworks.style.display="block";
+
+    final.style.display="flex";
+
+    /*
+       BIG FIREWORKS
+    */
+
+    const positions=[
+
+        [18,25],
+        [50,18],
+        [82,25],
+        [30,45],
+        [70,45],
+        [50,65],
+        [12,60],
+        [88,60]
+
+    ];
+
+    positions.forEach((pos,index)=>{
+
+        setTimeout(()=>{
+
+            createBigFirework(
+                pos[0],
+                pos[1]
+            );
+
+        },index*350);
+
+    });
+
+
+    createConfetti(180);
+
+
+    setTimeout(()=>{
+
+        fireworks.style.display="none";
+
+    },7000);
+
+}
+
+
+/* CREATE BIG FIREWORK */
+
+function createBigFirework(xPercent,yPercent){
+
+    const center=
+    document.createElement("div");
+
+    center.style.position="absolute";
+
+    center.style.left=
+    xPercent+"%";
+
+    center.style.top=
+    yPercent+"%";
+
+    center.style.width="10px";
+
+    center.style.height="10px";
+
+    center.style.borderRadius="50%";
+
+    center.style.background="white";
+
+    center.style.boxShadow=
+    "0 0 20px white,0 0 45px #ff6baa";
+
+    document.getElementById("fireworks")
+    .appendChild(center);
+
+
+    const colors=[
+        "#ff6b9d",
+        "#ffd166",
+        "#7ae7ff",
+        "#c084fc",
+        "#ffffff",
+        "#75f0c0"
+    ];
+
+
+    /*
+       More particles = bigger fireworks
+    */
+
+    for(let i=0;i<55;i++){
+
+        const particle=
+        document.createElement("div");
+
+        particle.className=
+        "firework-particle";
+
+        particle.style.background=
+        colors[
+            Math.floor(
+                Math.random()*colors.length
+            )
+        ];
+
+        const angle=
+        (Math.PI*2*i)/55;
+
+        const distance=
+        70+Math.random()*140;
+
+        particle.style.setProperty(
+            "--x",
+            Math.cos(angle)*distance+"px"
+        );
+
+        particle.style.setProperty(
+            "--y",
+            Math.sin(angle)*distance+"px"
+        );
+
+        particle.style.left="0";
+        particle.style.top="0";
+
+        center.appendChild(particle);
+
+    }
+
+
+    setTimeout(()=>{
+
+        center.remove();
+
+    },1800);
+
+}
+
+
+/* =====================================================
+   CONFETTI
+===================================================== */
+
+function createConfetti(amount){
+
+    const colors=[
+        "#ff5c91",
+        "#a56cff",
+        "#ffd166",
+        "#5ed0c4",
+        "#ef70c4",
+        "#ffffff"
+    ];
+
+    for(let i=0;i<amount;i++){
+
+        const piece=
+        document.createElement("div");
+
+        piece.className="confetti";
+
+        piece.style.left=
+        Math.random()*100+"vw";
+
+        piece.style.background=
+        colors[
+            Math.floor(
+                Math.random()*colors.length
+            )
+        ];
+
+        piece.style.width=
+        (6+Math.random()*8)+"px";
+
+        piece.style.height=
+        (6+Math.random()*12)+"px";
+
+        piece.style.animationDuration=
+        (2.5+Math.random()*3)+"s";
+
+        piece.style.animationDelay=
+        Math.random()*1.5+"s";
+
+        document.body.appendChild(piece);
+
+        setTimeout(()=>{
+
+            piece.remove();
+
+        },6000);
+
+    }
+
+}
+
+
+/* =====================================================
+   BACKGROUND SPARKS
+===================================================== */
+
+function createBackgroundSparks(){
+
+    const bg=
+    document.getElementById("bg");
+
+    for(let i=0;i<25;i++){
+
+        const spark=
+        document.createElement("div");
+
+        spark.className="spark";
+
+        spark.style.left=
+        Math.random()*100+"vw";
+
+        spark.style.top=
+        Math.random()*100+"vh";
+
+        spark.style.animationDelay=
+        Math.random()*3+"s";
+
+        bg.appendChild(spark);
+    }
+
+}
+
+
+/* =====================================================
+   SHAKE ANIMATION
+===================================================== */
+
+const style=
+document.createElement("style");
+
+style.textContent=`
+
+@keyframes shake{
+
+    0%,100%{
+        transform:translateX(0);
+    }
+
+    25%{
+        transform:translateX(-8px);
+    }
+
+    75%{
+        transform:translateX(8px);
+    }
+
+}
+
+`;
+
+document.head.appendChild(style);
+
+
+/* =====================================================
+   ESC KEY — CLOSE MODALS
+===================================================== */
+
+document.addEventListener("keydown",function(e){
+
+    if(e.key==="Escape"){
+
+        document.querySelectorAll(".modal")
+        .forEach(modal=>{
+
+            modal.style.display="none";
+
+        });
+
+        document.body.style.overflow="";
+    }
+
+});
+
+
+/* =====================================================
+   INITIAL SETUP
+===================================================== */
+
+window.addEventListener("load",()=>{
+
+    /*
+       Start background sparkles
+    */
+
+    createBackgroundSparks();
+
+    /*
+       Make sure only intro is visible
+    */
+
+    hideAll();
+
+    document.getElementById("intro")
+    .style.display="flex";
+
+});
+
+
+</script>
+
+</body>
+</html>
